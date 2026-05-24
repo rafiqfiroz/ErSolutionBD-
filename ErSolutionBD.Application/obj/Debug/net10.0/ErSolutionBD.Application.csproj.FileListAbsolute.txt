@@ -1,0 +1,15 @@
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\bin\Debug\net10.0\ErSolutionBD.Application.deps.json
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\bin\Debug\net10.0\ErSolutionBD.Application.dll
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\bin\Debug\net10.0\ErSolutionBD.Application.pdb
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\bin\Debug\net10.0\ErSolutionBD.Domain.dll
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\bin\Debug\net10.0\ErSolutionBD.Domain.pdb
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\obj\Debug\net10.0\ErSolutionBD.Application.csproj.AssemblyReference.cache
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\obj\Debug\net10.0\ErSolutionBD.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\obj\Debug\net10.0\ErSolutionBD.Application.AssemblyInfoInputs.cache
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\obj\Debug\net10.0\ErSolutionBD.Application.AssemblyInfo.cs
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\obj\Debug\net10.0\ErSolutionBD.Application.csproj.CoreCompileInputs.cache
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\obj\Debug\net10.0\ErSoluti.4F881C37.Up2Date
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\obj\Debug\net10.0\ErSolutionBD.Application.dll
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\obj\Debug\net10.0\refint\ErSolutionBD.Application.dll
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\obj\Debug\net10.0\ErSolutionBD.Application.pdb
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Application\obj\Debug\net10.0\ref\ErSolutionBD.Application.dll

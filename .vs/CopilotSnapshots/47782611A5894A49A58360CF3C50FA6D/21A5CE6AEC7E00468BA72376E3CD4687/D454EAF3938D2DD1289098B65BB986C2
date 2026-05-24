@@ -1,0 +1,11 @@
+﻿using ErSolutionBD.Domain.Entities;
+
+namespace ErSolutionBD.Application.Interfaces.Repositories
+{
+    public interface IInstrumentRepository : IRepository<Instrument>
+    {
+        Task<IEnumerable<Instrument>> GetInstrumentsByCategoryAsync(int categoryId);
+        Task<IEnumerable<Instrument>> GetAllWithCategoryAsync();
+        Task<IEnumerable<Instrument>> SearchInstrumentsAsync(string searchTerm);
+    }
+}

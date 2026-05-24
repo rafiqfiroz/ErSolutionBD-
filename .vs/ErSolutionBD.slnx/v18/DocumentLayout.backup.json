@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Work\\Coding\\ErSolutionBD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A80B551E-830F-EC7D-A623-F6812E4C2AB5}|ErSolutionBD.API\\ErSolutionBD.API.csproj|d:\\work\\coding\\ersolutionbd\\ersolutionbd.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A80B551E-830F-EC7D-A623-F6812E4C2AB5}|ErSolutionBD.API\\ErSolutionBD.API.csproj|solutionrelative:ersolutionbd.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A80B551E-830F-EC7D-A623-F6812E4C2AB5}|ErSolutionBD.API\\ErSolutionBD.API.csproj|d:\\work\\coding\\ersolutionbd\\ersolutionbd.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A80B551E-830F-EC7D-A623-F6812E4C2AB5}|ErSolutionBD.API\\ErSolutionBD.API.csproj|solutionrelative:ersolutionbd.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575665E9-8514-B1C9-2D8D-33C37AF5AFE5}|ErSolutionBD.Application\\ErSolutionBD.Application.csproj|d:\\work\\coding\\ersolutionbd\\ersolutionbd.application\\dtos\\instrumentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575665E9-8514-B1C9-2D8D-33C37AF5AFE5}|ErSolutionBD.Application\\ErSolutionBD.Application.csproj|solutionrelative:ersolutionbd.application\\dtos\\instrumentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575665E9-8514-B1C9-2D8D-33C37AF5AFE5}|ErSolutionBD.Application\\ErSolutionBD.Application.csproj|d:\\work\\coding\\ersolutionbd\\ersolutionbd.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575665E9-8514-B1C9-2D8D-33C37AF5AFE5}|ErSolutionBD.Application\\ErSolutionBD.Application.csproj|solutionrelative:ersolutionbd.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575665E9-8514-B1C9-2D8D-33C37AF5AFE5}|ErSolutionBD.Application\\ErSolutionBD.Application.csproj|d:\\work\\coding\\ersolutionbd\\ersolutionbd.application\\interfaces\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575665E9-8514-B1C9-2D8D-33C37AF5AFE5}|ErSolutionBD.Application\\ErSolutionBD.Application.csproj|solutionrelative:ersolutionbd.application\\interfaces\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575665E9-8514-B1C9-2D8D-33C37AF5AFE5}|ErSolutionBD.Application\\ErSolutionBD.Application.csproj|d:\\work\\coding\\ersolutionbd\\ersolutionbd.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575665E9-8514-B1C9-2D8D-33C37AF5AFE5}|ErSolutionBD.Application\\ErSolutionBD.Application.csproj|solutionrelative:ersolutionbd.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Work\\Coding\\ErSolutionBD\\ErSolutionBD.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ErSolutionBD.API\\appsettings.json",
+              "ToolTip": "D:\\Work\\Coding\\ErSolutionBD\\ErSolutionBD.API\\appsettings.json",
+              "RelativeToolTip": "ErSolutionBD.API\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T16:11:25.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Work\\Coding\\ErSolutionBD\\ErSolutionBD.API\\Program.cs",
+              "RelativeDocumentMoniker": "ErSolutionBD.API\\Program.cs",
+              "ToolTip": "D:\\Work\\Coding\\ErSolutionBD\\ErSolutionBD.API\\Program.cs",
+              "RelativeToolTip": "ErSolutionBD.API\\Program.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAkwHcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:11:08.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InstrumentDto.cs",
+              "DocumentMoniker": "D:\\Work\\Coding\\ErSolutionBD\\ErSolutionBD.Application\\DTOs\\InstrumentDto.cs",
+              "RelativeDocumentMoniker": "ErSolutionBD.Application\\DTOs\\InstrumentDto.cs",
+              "ToolTip": "D:\\Work\\Coding\\ErSolutionBD\\ErSolutionBD.Application\\DTOs\\InstrumentDto.cs",
+              "RelativeToolTip": "ErSolutionBD.Application\\DTOs\\InstrumentDto.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwBwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:07:00.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\Work\\Coding\\ErSolutionBD\\ErSolutionBD.Application\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "ErSolutionBD.Application\\DTOs\\ProductDto.cs",
+              "ToolTip": "D:\\Work\\Coding\\ErSolutionBD\\ErSolutionBD.Application\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "ErSolutionBD.Application\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAA5wIUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:06:46.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\Work\\Coding\\ErSolutionBD\\ErSolutionBD.Application\\Interfaces\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "ErSolutionBD.Application\\Interfaces\\Services\\IProductService.cs",
+              "ToolTip": "D:\\Work\\Coding\\ErSolutionBD\\ErSolutionBD.Application\\Interfaces\\Services\\IProductService.cs",
+              "RelativeToolTip": "ErSolutionBD.Application\\Interfaces\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:06:28.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\Work\\Coding\\ErSolutionBD\\ErSolutionBD.Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "ErSolutionBD.Application\\Services\\ProductService.cs",
+              "ToolTip": "D:\\Work\\Coding\\ErSolutionBD\\ErSolutionBD.Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "ErSolutionBD.Application\\Services\\ProductService.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAkwNYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:05:58.683Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

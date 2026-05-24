@@ -1,0 +1,11 @@
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Domain\bin\Debug\net10.0\ErSolutionBD.Domain.deps.json
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Domain\bin\Debug\net10.0\ErSolutionBD.Domain.dll
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Domain\bin\Debug\net10.0\ErSolutionBD.Domain.pdb
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Domain\obj\Debug\net10.0\ErSolutionBD.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Domain\obj\Debug\net10.0\ErSolutionBD.Domain.AssemblyInfoInputs.cache
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Domain\obj\Debug\net10.0\ErSolutionBD.Domain.AssemblyInfo.cs
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Domain\obj\Debug\net10.0\ErSolutionBD.Domain.csproj.CoreCompileInputs.cache
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Domain\obj\Debug\net10.0\ErSolutionBD.Domain.dll
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Domain\obj\Debug\net10.0\refint\ErSolutionBD.Domain.dll
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Domain\obj\Debug\net10.0\ErSolutionBD.Domain.pdb
+D:\Work\Coding\ErSolutionBD\ErSolutionBD.Domain\obj\Debug\net10.0\ref\ErSolutionBD.Domain.dll

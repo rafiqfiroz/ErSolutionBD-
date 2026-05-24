@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ErSolutionBD.API/ErSolutionBD.API.csproj" />
+  <Project Path="ErSolutionBD.Application/ErSolutionBD.Application.csproj" />
+  <Project Path="ErSolutionBD.Domain/ErSolutionBD.Domain.csproj" />
+  <Project Path="ErSolutionBD.Infrastructure/ErSolutionBD.Infrastructure.csproj" />
+</Solution>
